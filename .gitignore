@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+.vercel/
+
+# OS
+.DS_Store
+.vercel
+
+# Playwright MCP debugging artifacts
+.playwright-mcp/
+
+# secrets & local
+.env
+.env.*
+!.env.example
+.vercel/
+.claude/
+CLAUDE.md
+node_modules/
+__pycache__/
+.venv/
+*.log
+.DS_Store

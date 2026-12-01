@@ -1,0 +1,17 @@
+[
+  {"id": "prov-001", "name": "Dr. Elena Vasquez", "specialty": "cardiology", "npi": "1234567890", "accepting_new": true},
+  {"id": "prov-002", "name": "Dr. James Okonkwo", "specialty": "cardiology", "npi": "1234567891", "accepting_new": true},
+  {"id": "prov-003", "name": "Dr. Susan Park", "specialty": "cardiology", "npi": "1234567892", "accepting_new": false},
+  {"id": "prov-004", "name": "Dr. Marcus Chen", "specialty": "orthopedics", "npi": "2234567890", "accepting_new": true},
+  {"id": "prov-005", "name": "Dr. Aisha Williams", "specialty": "orthopedics", "npi": "2234567891", "accepting_new": true},
+  {"id": "prov-006", "name": "Dr. Robert Goldstein", "specialty": "orthopedics", "npi": "2234567892", "accepting_new": true},
+  {"id": "prov-007", "name": "Dr. Priya Sharma", "specialty": "neurology", "npi": "3234567890", "accepting_new": true},
+  {"id": "prov-008", "name": "Dr. Thomas Burke", "specialty": "neurology", "npi": "3234567891", "accepting_new": false},
+  {"id": "prov-009", "name": "Dr. Mei Lin", "specialty": "neurology", "npi": "3234567892", "accepting_new": true},
+  {"id": "prov-010", "name": "Dr. Carlos Rivera", "specialty": "dermatology", "npi": "4234567890", "accepting_new": true},
+  {"id": "prov-011", "name": "Dr. Hannah Schmidt", "specialty": "dermatology", "npi": "4234567891", "accepting_new": true},
+  {"id": "prov-012", "name": "Dr. Kevin Osei", "specialty": "dermatology", "npi": "4234567892", "accepting_new": true},
+  {"id": "prov-013", "name": "Dr. Patricia Reyes", "specialty": "oncology", "npi": "5234567890", "accepting_new": true},
+  {"id": "prov-014", "name": "Dr. David Nakamura", "specialty": "oncology", "npi": "5234567891", "accepting_new": true},
+  {"id": "prov-015", "name": "Dr. Fatima Hassan", "specialty": "oncology", "npi": "5234567892", "accepting_new": false}
+]

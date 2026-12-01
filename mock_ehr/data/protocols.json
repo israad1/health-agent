@@ -1,0 +1,27 @@
+{
+  "cardiology": {
+    "intake_questions": ["chest pain location", "onset duration", "radiation to arm or jaw", "associated symptoms"],
+    "urgency_flags": ["severe chest pain", "shortness of breath at rest", "syncope"],
+    "appointment_types": ["new patient consult", "follow-up", "stress test", "echo referral"]
+  },
+  "orthopedics": {
+    "intake_questions": ["injury mechanism", "pain scale 1-10", "range of motion limitation", "prior imaging"],
+    "urgency_flags": ["acute fracture", "unable to bear weight", "joint dislocation"],
+    "appointment_types": ["new patient consult", "post-op follow-up", "injection", "pre-surgical"]
+  },
+  "neurology": {
+    "intake_questions": ["headache frequency", "neurological symptoms", "medication list", "family history"],
+    "urgency_flags": ["sudden severe headache", "facial drooping", "arm weakness", "speech difficulty"],
+    "appointment_types": ["new patient consult", "EEG", "EMG", "medication management"]
+  },
+  "dermatology": {
+    "intake_questions": ["lesion duration", "size change", "color change", "prior skin conditions"],
+    "urgency_flags": ["rapidly changing mole", "bleeding lesion", "widespread rash with fever"],
+    "appointment_types": ["new patient consult", "biopsy", "follow-up", "cosmetic consult"]
+  },
+  "oncology": {
+    "intake_questions": ["cancer type and stage", "current treatment", "referring provider", "symptom changes"],
+    "urgency_flags": ["new neurological symptoms", "uncontrolled pain", "fever over 101"],
+    "appointment_types": ["new patient consult", "chemo check-in", "imaging review", "clinical trial screening"]
+  }
+}
